@@ -110,3 +110,18 @@ It is the difference between Expectation of a squared random variable and the ex
   
 [link 1](https://www.countbayesie.com/blog/2019/1/30/a-deeper-look-at-mean-squared-error)
  
+## **Optimizer:**
+Finding the best numerical solution to a given problem is an very important in machine learning . Optimizers combined with loss functions are the key factors that enable machine learning to work for your data
+During the training process we tweak and change the parameters of our modelto try and minimize the loss function and make a prediction as correct as possible but how exactly do we do that? How do you change the parameters of your model, by how much and when
+Optimizers tie together the loss function and model parameters by updating the model in response to the output of the loss function. Loss function is the guide to the optimizer telling it whether it is moving in right or wrong direction 
+### **Gradient Descent:**
+How it works:
+* Calculate what a small change change in individual weight would do to the loss function (it like deciding which way to go)
+* Adjust each individual weight based on its gradient(take a small step in the determined direction)
+* Keep doing step 1 and 2 until the loss function gets as low as possible <br><br>
+The tricky part of algorithm is understanding gradient they are partial derivatives and are a measure of change. They connect the loss function and weight <br>
+One hiccup that you might experience during optimization is getting stuck at local minima when dealing with high dimensional data sets its possible you will find an area where you find an area where it seems like you have reached the lowest possible value for your loss function but it's just a local minima <br>
+In order to avoid getting stuck in local minina we make sure we use proper learning rate 
+### Learning Rate:
+   
+
