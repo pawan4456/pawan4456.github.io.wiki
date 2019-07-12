@@ -95,3 +95,18 @@ f(z) = max(0,z)
 [Blog 5](https://towardsdatascience.com/activation-functions-neural-networks-1cbd9f8d91d6)
 
 # **Loss Functions **
+-Loss Function is used to measure the inconsistency between the predicted value and the actual value 
+1. Mean Squared Error
+
+## **Mean Squared Error:**
+- MSE is used in linear regression as the performance measure 
+- The method of minimizing MSE is called Ordinary least squares. OLS is that the optimized fitting line should be a line which minimizes the sum of distance of each point to the regression line
+- If using sigmoid as the activation function the quadratic loss function suffers the problem of low convergence(learning rate) for other activation functions it won't have much effect
+### Bias: 
+It is the average difference between the estimator and true value. So its values can be positive when our model predicts more than the actual value, negative if predicted value is less than the actual value and zero if both the predicted and true value are same
+                 bias = avg(Y(pred) - Y(actual))
+### Variance:
+It is the difference between Expectation of a squared random variable and the expectation of random variable squared 
+  
+[link 1](https://www.countbayesie.com/blog/2019/1/30/a-deeper-look-at-mean-squared-error)
+ 
