@@ -114,6 +114,9 @@ It is the difference between Expectation of a squared random variable and the ex
 Finding the best numerical solution to a given problem is an very important in machine learning . Optimizers combined with loss functions are the key factors that enable machine learning to work for your data
 During the training process we tweak and change the parameters of our modelto try and minimize the loss function and make a prediction as correct as possible but how exactly do we do that? How do you change the parameters of your model, by how much and when
 Optimizers tie together the loss function and model parameters by updating the model in response to the output of the loss function. Loss function is the guide to the optimizer telling it whether it is moving in right or wrong direction 
+1. Gradient Descent
+2. Stochastic Gradient Descent 
+3. Adagrad
 ### **Gradient Descent:**
 How it works:
 * Calculate what a small change change in individual weight would do to the loss function (it like deciding which way to go)
@@ -123,5 +126,12 @@ The tricky part of algorithm is understanding gradient they are partial derivati
 One hiccup that you might experience during optimization is getting stuck at local minima when dealing with high dimensional data sets its possible you will find an area where you find an area where it seems like you have reached the lowest possible value for your loss function but it's just a local minima <br>
 In order to avoid getting stuck in local minina we make sure we use proper learning rate 
 ### Learning Rate:
-   
-
+   We don't want to make a jump so large that we skip over the optimal value and at the same time we don't want to take steps that are too slow because then we might not end up with the right values it leads to converge our optimizer at local minima<br>
+Learning rate is a variable we multiply it with gradient for scaling in such a way that it converges.It is a very small number usually something like 0.001 
+![learning_rate](https://blog.algorithmia.com/wp-content/uploads/2018/05/word-image-2.png)
+### Regularization:
+Overfitting means that your model predicts on the data that you used to train it but performs poor on the new data that it hasn't seen before. This happen when one parameter is weighted too heavy and end's up dominating the formula Regularization is a term added into the optimization part inorder to avoid this<br><br>
+In regularization a special piece is added on to the loss function that penalizes large weight values. This means that even the prediction is correct it will penalize the large weight values.It makes sure that your weights stay on the same side and thus generalize better to the new data
+## Stochastic Gradient Descent:
+Instead of calculating the gradient for all of your training examples some times its more efficient to use a subset of training examples each time. These subsets can be batches or random values 
+## Adagrad:
